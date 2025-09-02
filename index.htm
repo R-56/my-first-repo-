@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disaster Management Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+</head>
+<body>
+    <header>
+        <h1>Disaster Management Dashboard</h1>
+    </header>
+
+    <!-- Hero Section with Background -->
+    <section class="hero">
+        <div class="overlay"></div>
+        <h2>Your Guide to Safety and Recovery During Disasters</h2>
+    </section>
+
+    <div class="container">
+        <!-- Disaster Phases Section -->
+        <div class="dashboard">
+            <div class="dashboard-item">
+                <h3>Before Disaster</h3>
+                <p>Learn how to prepare and mitigate risks before a disaster strikes. Ensure you have emergency kits, evacuation routes, and understand basic survival skills.</p>
+            </div>
+            <div class="dashboard-item">
+                <h3>During Disaster</h3>
+                <p>Access real-time updates and safety information on how to respond during disasters. Stay informed and follow official instructions.</p>
+            </div>
+            <div class="dashboard-item">
+                <h3>After Disaster</h3>
+                <p>Get help during recovery. Access assistance, relief funds, and post-disaster rebuilding tips. Contact authorities for damages and repairs.</p>
+            </div>
+        </div>
+
+        <!-- Interactive Map -->
+        <div class="map-section">
+            <h3>Find Shelters & Affected Areas</h3>
+            <div id="map" style="height: 400px;"></div>
+        </div>
+
+        <!-- Additional Information and Resources -->
+        <div class="additional-info">
+            <div class="info-item">
+                <h3>Emergency Contacts</h3>
+                <ul>
+                    <li>Disaster Hotline: <strong>123-456-7890</strong></li>
+                    <li>Fire Department: <strong>999</strong></li>
+                    <li>Ambulance: <strong>101</strong></li>
+                </ul>
+            </div>
+
+            <div class="info-item">
+                <h3>Rescue Websites & Resources</h3>
+                <ul>
+                    <li><a href="https://www.redcross.org">American Red Cross</a></li>
+                    <li><a href="https://www.ready.gov">Ready.gov - FEMA</a></li>
+                    <li><a href="https://www.ndma.gov.in">National Disaster Management Authority (India)</a></li>
+                </ul>
+            </div>
+
+            <div class="info-item">
+                <h3>Shelter Locations</h3>
+                <p>Find local shelter locations using the interactive map or contact local authorities for the nearest evacuation points.</p>
+            </div>
+
+            <div class="info-item">
+                <h3>Real-Time Weather Updates</h3>
+                <p>Stay updated with real-time weather data from trusted sources:</p>
+                <ul>
+                    <li><a href="https://weather.com">The Weather Channel</a></li>
+                    <li><a href="https://www.noaa.gov">NOAA</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Disaster Management Initiative</p>
+    </footer>
+
+    <!-- Leaflet.js and JS Scripts -->
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
